@@ -107,6 +107,19 @@
       color: var(--secondary-color);
     }
 
+    .merci-header {
+      justify-content: center;
+      border-bottom: 1px solid #E2E8F0;
+    }
+
+    .merci-footer-link-container {
+      margin-top: 30px;
+    }
+
+    .merci-footer-copyright {
+      font-size: 0.9rem;
+    }
+
     .footer-text {
       padding: 20px;
       opacity: 0.8;
@@ -144,7 +157,7 @@
 <body>
 
   <!-- Header Simplifié -->
-  <header style="justify-content: center; border-bottom: 1px solid #E2E8F0;">
+  <header class="merci-header">
     <a href="index.html" class="logo">WorkIn<span>Lux</span></a>
   </header>
 
@@ -159,12 +172,12 @@
       
       <div class="merci-info-box">
         <p class="merci-info-title">⏱ Prochaine étape</p>
-        <p class="merci-info-text">Veuillez patienter 10 à 15 minutes. Vous recevrez une confirmation et les détails de votre candidature directement dans votre boîte mail.</p>
+        <p class="merci-info-text">Veuillez consulter votre boite email dans les 10 minutes qui suivent pour savoir si vous avez été accepté ou non, Merci</p>
       </div>
 
       <p class="merci-subtext">Notre équipe examinera votre dossier et vous contactera dans les meilleurs délais avec les prochaines étapes du processus de recrutement.</p>
 
-      <div style="margin-top: 30px;">
+      <div class="merci-footer-link-container">
         <a href="index.html" class="merci-footer-link">Retour à l'accueil</a>
       </div>
     </div>
@@ -172,7 +185,7 @@
 
   <!-- Footer Simplifié -->
   <footer class="footer-text">
-    <p style="font-size: 0.9rem;">© 2026 WorkInLux.</p>
+    <p class="merci-footer-copyright">© 2026 WorkInLux.</p>
   </footer>
 
 </body>

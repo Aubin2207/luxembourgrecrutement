@@ -516,6 +516,27 @@ nav a:hover {
   background: linear-gradient(180deg, rgba(15, 27, 60, 0) 10%, rgba(15, 27, 60, 0.75) 100%);
 }
 
+/* Photo card background images */
+.photo-1 {
+  background-image: url('./Luxembourg Work Permit.jfif');
+}
+
+.photo-2 {
+  background-image: url('./Travailler au Luxembourg _ avantages, salaires,___.jfif');
+}
+
+.photo-3 {
+  background-image: url('./Aeroflot.jfif');
+}
+
+.photo-4 {
+  background-image: url('./Business class.jfif');
+}
+
+.photo-5 {
+  background-image: url('./Luanda, aeroporto 4 de Fevereiro_.jfif');
+}
+
 .photo-overlay {
   position: absolute;
   left: 0;
@@ -627,9 +648,20 @@ footer {
   margin-top: 50px;
 }
 
+.footer-logo {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
 footer p {
   opacity: 0.85;
   line-height: 1.8;
+}
+
+.footer-copyright {
+  margin-top: 20px;
+  font-size: 0.9rem;
 }
 
 /* Animations */
