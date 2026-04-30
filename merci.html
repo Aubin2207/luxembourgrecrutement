@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merci - WorkInLux</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Styles spécifiques pour la page merci.html */
+    .merci-container {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    
+    .success-icon {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto 20px;
+      background: linear-gradient(135deg, var(--success), var(--secondary-color));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      color: var(--white);
+      animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      box-shadow: 0 15px 35px rgba(0, 180, 166, 0.3);
+    }
+
+    .success-icon svg {
+      width: 60px;
+      height: 60px;
+      stroke: var(--white);
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .merci-content {
+      background: var(--white);
+      padding: 50px;
+      border-radius: var(--border-radius);
+      box-shadow: var(--box-shadow);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .merci-content h1 {
+      color: var(--primary-color);
+      margin-bottom: 15px;
+      font-size: 2.2rem;
+    }
+
+    .merci-content p {
+      margin-bottom: 25px;
+      font-size: 1.1rem;
+      color: var(--text-color);
+    }
+
+    .merci-success-text {
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 20px;
+    }
+
+    .merci-subtext {
+      font-size: 0.95rem;
+      color: var(--text-light);
+    }
+
+    .merci-info-box {
+      background: linear-gradient(135deg, rgba(0, 217, 255, 0.08), rgba(0, 180, 166, 0.08));
+      border: 2px solid rgba(0, 217, 255, 0.3);
+      border-radius: 14px;
+      padding: 24px;
+      margin: 28px 0;
+      box-shadow: 0 8px 20px rgba(0, 217, 255, 0.08);
+    }
+
+    .merci-info-title {
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .merci-info-text {
+      color: var(--text-color);
+      font-size: 0.98rem;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .merci-footer-link {
+      color: var(--primary-color);
+      text-decoration: underline;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .merci-footer-link:hover {
+      color: var(--secondary-color);
+    }
+
+    .footer-text {
+      padding: 20px;
+      opacity: 0.8;
+    }
+
+    @keyframes scaleIn {
+      from { transform: scale(0); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      .merci-content {
+        padding: 30px 20px;
+      }
+
+      .merci-content h1 {
+        font-size: 1.8rem;
+      }
+
+      .success-icon {
+        font-size: 3rem;
+      }
+
+      .merci-info-box {
+        margin: 20px 0;
+        padding: 18px;
+      }
+
+      .merci-info-title {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Simplifié -->
+  <header style="justify-content: center; border-bottom: 1px solid #E2E8F0;">
+    <a href="index.html" class="logo">WorkIn<span>Lux</span></a>
+  </header>
+
+  <!-- Contenu Principal -->
+  <div class="merci-container">
+    <div class="merci-content">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h1>Candidature Envoyée !</h1>
+      <p>Félicitations, nous avons bien reçu votre demande d'emploi pour le Luxembourg.</p>
+      
+      <div class="merci-info-box">
+        <p class="merci-info-title">⏱ Prochaine étape</p>
+        <p class="merci-info-text">Veuillez patienter 10 à 15 minutes. Vous recevrez une confirmation et les détails de votre candidature directement dans votre boîte mail.</p>
+      </div>
+
+      <p class="merci-subtext">Notre équipe examinera votre dossier et vous contactera dans les meilleurs délais avec les prochaines étapes du processus de recrutement.</p>
+
+      <div style="margin-top: 30px;">
+        <a href="index.html" class="merci-footer-link">Retour à l'accueil</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Simplifié -->
+  <footer class="footer-text">
+    <p style="font-size: 0.9rem;">© 2026 WorkInLux.</p>
+  </footer>
+
+</body>
+</html>
